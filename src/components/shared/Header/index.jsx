@@ -6,7 +6,7 @@ const Header = () => {
             <nav className="navbar navbar-expand-lg bg-body py-3">
                 <div className="container-fluid">
                     {/* Logo / Brand */}
-                    <Link className="navbar-brand d-flex align-items-center ps-3" to="/">
+                    <Link className="navbar-brand d-flex align-items-center ps-5" to="/">
                         <i className="fa-solid fa-book fa-2xl" style={{ color: "#74C0FC" }}></i>
                         <span className="ms-2 fs-4 fw-semibold">Bookstore</span>
                     </Link>
@@ -64,7 +64,7 @@ const Header = () => {
                         </ul>
 
                         {/* Buttons */}
-                        <div className="d-flex pe-3 justify-content-center">
+                        <div className="d-flex pe-5 justify-content-center">
                             <Link to="/login" className="btn btn-outline-primary me-2">Login</Link>
                             <Link to="/register" className="btn btn-primary">Register</Link>
                         </div>

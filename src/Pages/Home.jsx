@@ -1,6 +1,6 @@
 import Contact from "../components/shared/Contact";
 import Hero from "../components/shared/Hero";
-import ProductList from "../components/shared/ProductList";
+import ProductList from "../components/shared/Books";
 import Team from "../components/shared/Team";
 
 const Home = () => {

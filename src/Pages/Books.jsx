@@ -1,4 +1,4 @@
-import ProductList from "../components/shared/ProductList";
+import ProductList from "../components/shared/Books";
 
 const Books = () => {
     return (

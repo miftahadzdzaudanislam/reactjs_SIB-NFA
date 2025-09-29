@@ -1,10 +1,37 @@
+import { useState } from "react";
+
 const Contact = () => {
+    const [submitted, setSubmitted] = useState(false);
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+        setSubmitted(true);
+
+        e.target.reset();
+
+        // sembunyikan alert setelah 3 detik
+        setTimeout(() => setSubmitted(false), 3000);
+    };
+
     return (
         <>
             <div className="container py-5 bg-secondary text-light rounded-4" id="contact">
                 <div className="col-md-8 mx-auto">
                     <h3 className="mb-3 fw-bold">Contact Us</h3>
-                    <form className="needs-validation">
+
+                    {submitted && (
+                        <div className="alert alert-success alert-dismissible fade show" role="alert">
+                            Pesanmu berhasil dikirim!
+                            <button
+                                type="button"
+                                className="btn-close"
+                                data-bs-dismiss="alert"
+                                aria-label="Close"
+                            ></button>
+                        </div>
+                    )}
+
+                    <form className="needs-validation" onSubmit={handleSubmit}>
                         <div className="row g-3">
                             <div className="col-12">
                                 <label htmlFor="name" className="form-label text-start d-block">

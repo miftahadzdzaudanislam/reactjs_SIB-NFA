@@ -7,24 +7,27 @@ import Login from './Pages/auth/Login'
 import Register from './Pages/auth/Register'
 import MyTeam from './Pages/MyTeam'
 import ContactUs from './Pages/ContactUs'
+import AuthLayout from './Layout/AuthLayout'
 
 function App() {
   return (
     <>
       <BrowserRouter>
         <div className="container">
-          <Layout>
-            <Routes>
+          <Routes>
+            <Route path="/" element={<Layout />}>
               <Route index element={<Home />} />
-              <Route path="/books" element={<Books />} />
-              <Route path="/team" element={<MyTeam />} />
-              <Route path="/contact" element={ <ContactUs />} />
-
-              <Route path="/login" element={<Login />} />
-              <Route path="/register" element={<Register />} />
+              <Route path="books" element={<Books />} />
+              <Route path="team" element={<MyTeam />} />
+              <Route path="contact" element={<ContactUs />} />
               <Route path="*" element={<h1 className='pt-5 mt-5'>404 Not Found</h1>} />
-            </Routes>
-          </Layout>
+            </Route>
+
+            <Route path="/auth" element={<AuthLayout />}>
+              <Route path="login" element={<Login />} />
+              <Route path="register" element={<Register />} />
+            </Route>
+          </Routes>
         </div>
       </BrowserRouter>
     </>

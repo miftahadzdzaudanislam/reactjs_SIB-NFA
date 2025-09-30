@@ -51,7 +51,7 @@ const RegisterForm = () => {
                                 <i className="fa-brands fa-github me-1"></i>
                                 Register with GitHub
                             </button>
-                            <p>Already have an account? <Link to="/login">Login</Link></p>
+                            <p>Already have an account? <Link to="/auth/login">Login</Link></p>
                         </div>
 
                     </div>

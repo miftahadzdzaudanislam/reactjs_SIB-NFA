@@ -46,7 +46,7 @@ const LoginForm = () => {
                                 <i className="fa-brands fa-github me-1"></i>
                                 Login with GitHub
                             </button>
-                            <p>Don't have an account? <Link to="/register">Register</Link></p>
+                            <p>Don't have an account? <Link to="/auth/register">Register</Link></p>
                         </div>
 
                     </div>

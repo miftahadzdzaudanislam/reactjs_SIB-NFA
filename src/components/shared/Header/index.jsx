@@ -65,8 +65,8 @@ const Header = () => {
 
                         {/* Buttons */}
                         <div className="d-flex pe-5 justify-content-center">
-                            <Link to="/login" className="btn btn-outline-primary me-2">Login</Link>
-                            <Link to="/register" className="btn btn-primary">Register</Link>
+                            <Link to="/auth/login" className="btn btn-outline-primary me-2">Login</Link>
+                            <Link to="/auth/register" className="btn btn-primary">Register</Link>
                         </div>
                     </div>
                 </div>

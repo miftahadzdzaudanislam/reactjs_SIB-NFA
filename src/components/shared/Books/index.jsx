@@ -42,13 +42,13 @@ const ProductList = () => {
 
             <div className="album py-5 bg-body-tertiary">
                 <div className="container">
-                    <div className="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3 mb-5">
+                    <div className="row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-3 g-3 g-md-4 mb-5">
 
                         {/* Looping data buku */}
                         {bookList.map((book) => (
                             <div className="col" key={book.id}>
                                 <div className="card shadow-sm">
-                                    <img src={book.image} alt={book.title} height={400} />
+                                    <img src={book.image} alt={book.title} style={{ minHeight: "400px"}} />
                                     <div className="card-body">
                                         <h5 className="card-title text-start fw-bold">{book.title} ({book.year})</h5>
                                         <p className="card-text text-start">
